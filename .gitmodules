@@ -1,0 +1,15 @@
+[submodule "AmyIvan-humanizer-zh"]
+	path = 降ai/AmyIvan-humanizer-zh
+	url = https://github.com/AmyIvan/humanizer-zh.git
+[submodule "Hyacehila-humanizer-zh-next"]
+	path = 降ai/Hyacehila-humanizer-zh-next
+	url = https://github.com/Hyacehila/humanizer-zh-next.git
+[submodule "op7418-Humanizer-zh"]
+	path = 降ai/op7418-Humanizer-zh
+	url = https://github.com/op7418/Humanizer-zh.git
+[submodule "yllscar728-academic-humanizer-zh"]
+	path = 降ai/yllscar728-academic-humanizer-zh
+	url = https://github.com/yllscar728/academic-humanizer-zh.git
+[submodule "zkrun-academic-humanizer-zh"]
+	path = 降ai/zkrun-academic-humanizer-zh
+	url = https://github.com/zkrun/academic-humanizer-zh.git
