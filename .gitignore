@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/templates/
+!/docs/
+!/README.md
+!/AGENTS.md
+!/templates/00 写作计划.md
+!/templates/01 证据.csv
+!/templates/02 交付记录.md
+!/docs/写作与修订.md
+!/docs/案例.md
+!/docs/工具.md
+!/writing.py
